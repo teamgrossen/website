@@ -9,4 +9,3 @@ aliases:
 links:
 ---
 
-Xenia Münger

@@ -9,4 +9,4 @@ aliases:
 links:
 ---
 
-Mathieu Robin
+Mathieu Robin was completing his PhD with Christine Grossen.

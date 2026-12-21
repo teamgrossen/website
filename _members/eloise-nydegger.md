@@ -9,4 +9,4 @@ aliases:
 links:
 ---
 
-Eloïse Nydegger
+Eloïse Nydegger works on a snow hare population genetics project.

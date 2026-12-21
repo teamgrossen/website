@@ -9,4 +9,6 @@ aliases:
 links:
 ---
 
-Céline Kalberer
+Céline Kalberer is doing her PhD in collaboration with Christine Grossen and Lukas Keller (UZH). 
+
+Céline works on bearded vultures.

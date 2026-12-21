@@ -13,3 +13,7 @@ links:
   google-scholar: hDV_heoAAAAJ
   github: teamgrossen
 ---
+
+My main research interest is how a near-extinction event (i.e., the interplay of demography and selection) affects the genetic risks of wild species and thus their future viability. I am especially interested in gene flow and deleterious mutation load.
+
+In collaboration with researchers who share my interests, we aim to address both fundamental questions in evolutionary biology and issues relevant to conservation strategies for endangered species.
