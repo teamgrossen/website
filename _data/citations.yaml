@@ -135,7 +135,7 @@
   date: '2023-10-01'
   link: https://doi.org/gsg7qn
   type: paper
-  image: https://www.cell.com/cms/attachment/5833ec41-2781-4840-84f3-2a902ee2c88f/gr2.jpg
+  image: images/pub_images/j.tree.2023.05.008.jpg
   tags:
   - Deleterious mutation load
   plugin: sources.py
@@ -156,7 +156,7 @@
   date: '2022-03-01'
   link: https://doi.org/gr98z3
   type: paper
-  image: https://academic.oup.com/view-large/figure/377284433/giac090fig1.jpg
+  image: images/pub_images/ece3.8739.jpg
   tags:
   - Aldabra giant tortoises
   plugin: sources.py
@@ -173,7 +173,7 @@
   date: '2020-02-21'
   link: https://doi.org/ghw7ch
   type: paper
-  image: https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-020-14803-1/MediaObjects/41467_2020_14803_Fig1_HTML.png?as=webp
+  image: images/pub_images/s41467-020-14803-1.webp
   tags:
   - Alpine ibex
   plugin: sources.py
@@ -191,7 +191,7 @@
   date: '2021-06-24'
   link: https://doi.org/gm3xpk
   type: paper
-  image: https://onlinelibrary.wiley.com/cms/asset/2cc18a1f-704e-4b6a-b053-364bc2169f1c/men13442-fig-0002-m.png
+  image: images/pub_images/1755-0998.13442.png
   tags:
   - Alpine ibex
   plugin: sources.py
@@ -207,7 +207,7 @@
   date: '2012-10-11'
   link: https://doi.org/f4qr45
   type: paper
-  image: https://oup.silverchair-cdn.com/oup/backfile/Content_public/Journal/evolut/67/3/10.1111_j.1558-5646.2012.01810.x/4/m_evo_1810_f2.gif?Expires=1688453950&Signature=wfNFR-XKOnA1Dy0bvGjJDx44TZJw2ed8S-3ErMOiNXrH7pEPBRi9ZDcn9-6wrGhA9weuNBQ-sqn414fPAlTKMILdMZGC0gp7cLwcHBxBCCpqCMBDAyxpemvLrmR657Llwi98WWK5-yi8EQCYW6OTFvfZd4Z3yolrvMB95ImretVQWVa4v9NJqp015hGUFwpyncERJ0Spkf7O1mGpXglB5JVKjbtaNd3UYF3Gqd~sDfET~-waD8QEQTB4PuLEjkGf6hyYD9imUDtwhOL8E9112zC3geSsR~73lG3ti3UYTlrunN09wHkn8kJ-WVMbpt3z-lGl0TwK77a8DjwZ-rPFpA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
+  image: images/pub_images/j.1558-5646.2012.01810.x.png
   tags:
   - Sex determination systems
   plugin: sources.py
@@ -228,7 +228,7 @@
   date: '2022-01-01'
   link: https://doi.org/gr6pzm
   type: paper
-  image: https://oup.silverchair-cdn.com/oup/backfile/Content_public/Journal/gigascience/11/10.1093_gigascience_giac090/2/m_giac090fig1.jpeg?Expires=1688193687&Signature=U9OhKJ94rzN2pcGwys3arT~EMSvE8Ns8GkcNCIBIi42JVeI3uQ8ahZ-uvO9XeI7KDnR9Gj15DkDNd0UCCPDA0YbbMxvNY5Kmjc5b-MpCLUJF~6SDgJ5L~GLwJxsM6f9VyQKHD3rkCenvoma6H5nwQYntuSTuNiHUp-pFdid0E0K8-ONFp8SH5RAXW~hQII1k0AOA1c2yvkLIJOnIiVtxCZ~ZqmkIgMeh9uhNIHn1MouI3Z7JjTGpcT40NaOUANtXJCqWk5Qd4JfmGIizVEbUF3f1dqSj7DkZHveA89-JcrnoqRNXJpzVDiu811fHXAX0PLdb3CzJMaWw6wWzjrM6eA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
+  image: images/pub_images/gigascience_giac090.jpg
   tags:
   - Aldabra giant tortoises
   plugin: sources.py
@@ -249,7 +249,7 @@
   date: '2022-06-05'
   link: https://doi.org/gqg7dn
   type: paper
-  image: https://onlinelibrary.wiley.com/cms/asset/b4ee8bae-377d-420c-a45b-6b6397f08077/mec16503-fig-0001-m.jpg
+  image: images/pub_images/mec.16503.jpg
   tags:
   - Alpine ibex
   - Ancient DNA
@@ -271,7 +271,7 @@
   date: '2021-07-07'
   link: https://doi.org/gr6pz5
   type: paper
-  image: https://onlinelibrary.wiley.com/cms/asset/b18c5229-a7a1-4a2e-9202-3246e2d50d81/men13452-fig-0004-m.jpg
+  image: images/pub_images/1755-0998.13452.jpg
   tags:
   - Alpine ibex
   plugin: sources.py
@@ -297,7 +297,7 @@
   date: '2011-05-17'
   link: https://doi.org/cz44vw
   type: paper
-  image: https://journals.plos.org/plosbiology/article/figure/image?size=large&id=10.1371/journal.pbio.1001062.g001
+  image: images/pub_images/journal.pbio.1001062.png
   tags:
   - Sex determination systems
   plugin: sources.py
@@ -320,7 +320,7 @@
   date: '2018-10-01'
   link: https://doi.org/gd52f3
   type: paper
-  image: https://onlinelibrary.wiley.com/cms/asset/a1ecf1fa-7e96-45c4-b79d-493683da69b6/mec14858-fig-0003-m.jpg
+  image: images/pub_images/mec.14858.jpg
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1111/eva.12575
@@ -335,7 +335,7 @@
   date: '2017-12-04'
   link: https://doi.org/gr98z4
   type: paper
-  image: https://onlinelibrary.wiley.com/cms/asset/e8ca8bb3-e391-4044-8ecf-34cca8d2f9bd/eva12575-fig-0003-m.jpg
+  image: images/pub_images/eva.12575.jpg
   tags:
   - Alpine ibex
   plugin: sources.py
@@ -352,7 +352,7 @@
   date: '2010-10-29'
   link: https://doi.org/bcfcn3
   type: paper
-  image: https://onlinelibrary.wiley.com/cms/asset/3f09468e-1f86-4015-87d2-91f9c9e3c04a/mec_4884_f3.gif
+  image: images/pub_images/j.1365-294X.2010.04884.x.gif
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1111/eva.12490
@@ -368,7 +368,7 @@
   date: '2017-10-27'
   link: https://doi.org/gc5hzw
   type: paper
-  image: https://onlinelibrary.wiley.com/cms/asset/1d163999-6b33-436d-a303-296c2ad4ecef/eva12490-fig-0001-m.jpg
+  image: images/pub_images/eva.12490.jpg
   tags:
   - Alpine ibex
   plugin: sources.py
@@ -384,7 +384,7 @@
   date: '2012-12-01'
   link: https://doi.org/f4dj5k
   type: paper
-  image: https://www.journals.uchicago.edu/cms/10.1086/668076/asset/images/large/fg1.jpeg
+  image: images/pub_images/668076.png
   tags:
   - Sex determination systems
   plugin: sources.py
@@ -401,7 +401,7 @@
   date: '2014-06-19'
   link: https://doi.org/f59w6g
   type: paper
-  image: https://journals.plos.org/plosgenetics/article/figure/image?size=large&id=10.1371/journal.pgen.1004438.g001
+  image: images/pub_images/journal.pgen.1004438.png
   tags:
   - Alpine ibex
   plugin: sources.py
@@ -418,7 +418,7 @@
   date: '2016-08-26'
   link: https://doi.org/f8463z
   type: paper
-  image: https://onlinelibrary.wiley.com/cms/asset/4518eb2f-3642-4b5a-80b4-50ef37fce670/mec13751-fig-0005-m.jpg
+  image: images/pub_images/mec.13751.jpg
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1111/j.1558-5646.2010.01098.x
@@ -448,7 +448,7 @@
   date: '2012-05-05'
   link: https://doi.org/f4bhzx
   type: paper
-  image: https://oup.silverchair-cdn.com/oup/backfile/Content_public/Journal/evolut/66/10/10.1111_j.1558-5646.2012.01661.x/4/m_evo_1661_f1.gif?Expires=1688862737&Signature=u6PdR5A2wsjug7v5UrqTq1Bs9gVEboGW8Lx2akFsy2sH5lVu5hPzROclbpFZsnz1LKOCog1RmQ4UicQ~VhGv-Qav6h2gjoxhySHqEBXYCdM54VWrOMGZ5jtLCQv3AIlywyGcJ2WnCJ2Fm0xaW6InzcpDYQgA6DECyIPG9SlqZ0u9jxyT3cR7L8ykExJEMyQ3wRRJxp2db-YD351Shax7vot5ap8IJj3Ish5FlBwtSs6IeHtjL~zUl1H5ipQ5enntQlmd4woNoTq3qVWVjtEAkjaK58OC3ifaIBcuiyIGLIRyvNNhjevBf4qFVABfVWORDwgKw20qfV6A~LBFPVQ2Ww__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
+  image: images/pub_images/j.1558-5646.2012.01661.x.png
   tags:
   - Sex determination systems
   plugin: sources.py
@@ -467,7 +467,7 @@
   date: '2011-11-11'
   link: https://doi.org/cx488v
   type: paper
-  image: https://link.springer.com/article/10.1007/s10344-011-0592-0/figures/1
+  image: images/pub_images/s10344-011-0592-0.png
   tags:
   - Alpine ibex
   plugin: sources.py
@@ -484,7 +484,7 @@
   date: '2016-10-01'
   link: https://doi.org/f87qgs
   type: paper
-  image: https://oup.silverchair-cdn.com/oup/backfile/Content_public/Journal/auk/133/4/10.1642_AUK-16-61.1/4/m_i0004-8038-133-4-698-f01.jpeg?Expires=1688770283&Signature=Zw4MItjtWlQU8qj0OzcFOysct1f4RFntzucuTy-B4Exb1FGeD6qsb3XW9vtOJHH8u9VZoSB~oStLv1dXha8zeYQP~B491~5Fji03Ub5JSCShrDSkH0ExIB1r5ar31Fx8JOSySrKSpX0t~IMh6kn5s~sHLIat3p~G1VVfFauVyKaPYtmFGHojnUk2seFXJPQcF-W1s3FNbkzYnXg6qmn3Y~oe96U56Dn28pDUOoPDI5j0eRgJhuNEyOVCm7QGdN7vXiVzDGy22HUMXuXMlgetdxG9bNEUtsRWLIp6qYICHg4zPNwvv4MoRL7AZNw~u6QF~wVWNIAS8YscmjqvvpYz1Q__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
+  image: images/pub_images/AUK-16-61.1.png
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.3389/fevo.2018.00144
@@ -519,7 +519,7 @@
   date: '2018-10-02'
   link: https://doi.org/gr982v
   type: paper
-  image: https://www.frontiersin.org/files/Articles/407750/fevo-06-00144-HTML-r2/image_m/fevo-06-00144-g003.jpg
+  image: images/pub_images/fevo.2018.00144.jpg
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1111/jbg.12226
@@ -548,7 +548,7 @@
   date: '2016-06-24'
   link: https://doi.org/f9kz7b
   type: paper
-  image: https://onlinelibrary.wiley.com/cms/asset/e08aef3a-0015-4ab7-b962-ee1210a80814/jbg12226-fig-0002-m.jpg
+  image: images/pub_images/jbg.12226.jpg
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1111/1755-0998.12779
@@ -563,7 +563,7 @@
   date: '2018-04-16'
   link: https://doi.org/gnn2cg
   type: paper
-  image: https://onlinelibrary.wiley.com/cms/asset/7e821da4-9fb6-4441-a6f3-84a1a892e7bf/men12779-fig-0001-m.jpg
+  image: images/pub_images/1755-0998.12779.jpg
   tags:
   - Alpine ibex
   plugin: sources.py
@@ -579,14 +579,14 @@
   date: '2021-07-28'
   link: https://doi.org/gr982w
   type: paper
-  image: https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs12686-021-01225-4/MediaObjects/12686_2021_1225_Fig1_HTML.png
+  image: images/pub_images/s12686-021-01225-4.png
   tags:
   - Aldabra giant tortoises
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1111/1755-0998.12075
-  title: Development of <scp>SNP</scp> markers identifying European wildcats, domestic
-    cats, and their admixed progeny
+  title: "Development of\n                    <scp>SNP</scp>\n                   \
+    \ markers identifying European wildcats, domestic cats, and their admixed progeny"
   authors:
   - B. Nussberger
   - M. P. Greminger
@@ -597,8 +597,97 @@
   date: '2013-02-11'
   link: https://doi.org/f4sqgb
   type: paper
-  image: https://onlinelibrary.wiley.com/cms/asset/23d47e22-d751-4d11-81f8-ca9fba2552ef/men12075-fig-0001-m.jpg
+  image: images/pub_images/1755-0998.12075.jpg
   tags:
   - European wildcat
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1038/s41559-026-03204-0
+  title: Lynx reintroduction from a bottlenecked source exposes a lethal genetic defect
+  authors:
+  - Janna Niehaus
+  - Michelle Imlau
+  - Saskia Keller
+  - Iris Marti
+  - Christine Breitenmoser
+  - Anna Letko
+  - Vidhya Jagannathan
+  - Lea Anna Hiller
+  - Arunasalam Naguleswaran
+  - Sven Rottenberg
+  - Christine Grossen
+  - Tosso Leeb
+  - Mirjam Pewsner
+  publisher: Nature Ecology &amp; Evolution
+  date: '2026-11-13'
+  link: https://doi.org/hcx9ww
+  type: paper
+  image: images/pub_images/03204-0.png
+  tags:
+  - European lynx
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.64898/2026.09.28.755134
+  title: Paleogenomic time series reveal 14,000 years of extinction and recolonization
+    in Alpine ibex
+  authors:
+  - Xenia Wietlisbach
+  - Mathieu Robin
+  - "Andreas F\xFCglistaler"
+  - Giada Ferrari
+  - Paul Cloarec-Pioffet
+  - Andreas Zechner
+  - Christophe Griggo
+  - Michel Blant
+  - Walter Imhof
+  - "Martin Tr\xFCssel"
+  - Jean-Marc Petillon
+  - Gunther Gressmann
+  - "Love Dal\xE9n"
+  - Daniel Wegmann
+  - Christine Grossen
+  publisher: openRxiv
+  date: '2026-10-02'
+  link: https://doi.org/hcx9wx
+  type: preprint
+  image: images/pub_images/755134.png
+  tags:
+  - Alpine ibex
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1186/s12864-026-12898-2
+  title: 'lcUMAPtSNE: use of non-linear dimensionality reduction techniques with genotype
+    likelihoods'
+  authors:
+  - Kerem Uzel
+  - Christine Grossen
+  - "F. G\xF6zde \xC7ilingir"
+  publisher: BMC Genomics
+  date: '2026-05-19'
+  link: https://doi.org/hcx9wz
+  type: paper
+  image: images/pub_images/12898-2.png
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.baae.2026.151862
+  title: Regional geography and anthropogenic landscape features shape genetic patterns
+    across populations of the endangered Alcon blue butterfly
+  authors:
+  - "F. G\xF6zde \xC7ilingir"
+  - Supriyo Dalui
+  - Stephanie Lucia Jud
+  - Daniela Weidmann-Csencsics
+  - Daniela Keller
+  - Kay Lucek
+  - "Goran Du\u0161ej"
+  - Felix Gugerli
+  - Christine Grossen
+  publisher: Basic and Applied Ecology
+  date: '2026-11-01'
+  link: https://doi.org/hcx9w2
+  type: paper
+  image: images/pub_images/151862.png
+  tags:
+  - Butterflies
   plugin: sources.py
   file: sources.yaml
