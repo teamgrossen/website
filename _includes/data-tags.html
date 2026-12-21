@@ -1,0 +1,14 @@
+{% comment %}
+  show every tag used in a data file (e.g. citations), sorted alphabetically.
+  this logic lives in an include because jekyll-spaceship escapes characters
+  on any markdown line containing a pipe, which breaks liquid filters.
+{% endcomment %}
+{% assign data_tags = site.data[include.data]
+  | map: "tags"
+  | join: ","
+  | split: ","
+  | array_filter
+  | uniq
+  | sort_natural
+%}
+{% include tags.html tags=data_tags %}
