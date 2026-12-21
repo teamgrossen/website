@@ -581,7 +581,7 @@
   type: paper
   image: https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs12686-021-01225-4/MediaObjects/12686_2021_1225_Fig1_HTML.png
   tags:
-  - Aldabra giant tortoise
+  - Aldabra giant tortoises
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1111/1755-0998.12075
