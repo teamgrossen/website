@@ -16,4 +16,4 @@ links:
   instagram: didicikit
 ---
 
-F. Gözde Çilingir is a scientific collaborator doing postdoctoral research with Christine Grossen.
+As a scientific collaborator, F. Gözde Çilingir contributes to several joint research projects with Christine Grossen.
