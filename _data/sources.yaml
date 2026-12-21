@@ -1,10 +1,6 @@
-- id: doi:10.1101/2025.11.06.686959
-  type: paper
-  image: images/lynx.png
-  tags:
-  - Deleterious mutation load
 - id: doi:10.1111/mec.70191
   type: paper
+  image: 
   tags: 
   - Conservation Genomics
 - id: doi:10.1101/2024.06.24.599926
@@ -34,7 +30,7 @@
    - Deleterious mutation load
 - id: doi:10.1002/ece3.8739
   type: paper
-  image: images/pub_images/ece3.8739.jpg
+  image: images/pub_images/ece3.8739.png
   tags: 
    - Aldabra giant tortoises
 - id: doi:10.1038/s41467-020-14803-1
@@ -104,7 +100,7 @@
   image: images/pub_images/mec.13751.jpg
 - id: doi:10.1111/j.1558-5646.2010.01098.x
   type: paper
-  image: https://oup.silverchair-cdn.com/oup/backfile/Content_public/Journal/evolut/65/1/10.1111_j.1558-5646.2010.01098.x/3/m_evo_1098_f3.gif?Expires=1688862449&Signature=pP-KqUQCdiDmF8VXn-RI4fPm48vUdxqEn5FZ-1rPELjWH0v4eJdsvHBOzgY~YDitp8BrdzyQyOVb-2-yy--ZUaqkd2rVKWmAfVLT0NLnQNcZUF3mm4g-VqvGOZ5TLuRXwLpEK955KSmghK4KccW4r9-PNT9yLsp2-yh-tNIFkpVBExkyFVMJvwAxcjnJOu7YizB2IMrgc~oiJssT0SUQq7fL-XvkJszFTx6ePsEYpFCTYtHEpKk3Ft5TA6JGu-m3kOBV7JA5GuSDClLPUlnVwJM7CdqoqezrtY8vHpr50ZUXjWKFxOcbAcHO6t7mLcLOSkfJXyHRUP6Y4NFKvQSY5g__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
+  image: images/pub_images/01098.png
   tags: 
    - Sex determination systems
 - id: doi:10.1111/j.1558-5646.2012.01661.x
