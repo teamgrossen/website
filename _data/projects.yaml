@@ -5,7 +5,7 @@
   link:
   description: Alpine ibex are an excellent model to investigate the population genomic consequences of profound bottlenecks. As a consequence of centuries-long strong hunting pressure, Alpine ibex nearly went extinct at the beginning of the 19th century, but recovered thanks to a very successful reintroduction program. We combine ancient, historic and modern samples spanning a period of more than 12000 years to investigate the consequences of near extinction (and locally frequent hybridisation with Domestic goat) on the genomic makeup of Alpine ibex.
   repo: 
-  tags:
+  tags: [Ongoing]
 - title: Bearded vulture
   subtitle: 
   group: featured
@@ -13,7 +13,7 @@
   link:
   description: The bearded vulture, previously extinct in the Alps, has made a comeback due to extensive conservation measures. However, the observation of individuals with defective feathers, unable to fly, raises concerns regarding genetic defects and their impact on the species' future. In this project we utilize state-of-the art genome analysis tools to assess the genetic risk factors in the current wild bearded vulture population, with special focus on genes involved in feather development.
   repo: 
-  tags:
+  tags: [Ongoing]
 - title: European wild cat
   subtitle: 
   group: featured
@@ -21,7 +21,7 @@
   link:
   description: European Wildcats are currently recovering in Switzerland after having almost completely disappeared in the middle of the 20th century. Due to a range expansion, the species gets increasingly into contact with Domestic cats resulting in fertile hybrids. We perform genome-wide analyses of introgression and mutation load in Wildcats and hybrids to improve our understanding, how well hybrids cope with their mixed ancestry of a wild and a domesticated species and how hybridisation may affect the long-term survivability of Wildcats.
   repo: 
-  tags:
+  tags: [Ongoing]
 - title: Aldabra giant tortoise
   subtitle: 
   group: featured
@@ -29,7 +29,7 @@
   link:
   description: The Aldabra giant tortoise is the sole survivor of at least nine giant tortoise species that once occupied most islands in the Western Indian Ocean. Aldabra giants are currently at fairly healthy numbers, but the future of the species is uncertain because of the very restricted distribution range and a high vulnerability to projected climate change (i.e. sea level rise). We use whole-genome and epigenome sequencing to lay the foundation for a significantly improved conservation management and enable scientifically relevant insights into the population structure of these iconic tortoises.
   repo: 
-  tags:
+  tags: [Ongoing]
 - title: Bumblebees
   subtitle: 
   group: featured
@@ -37,7 +37,7 @@
   link:
   description: In a pilot project on Bumblebees (_Bombus lapidarius_ and _B. pascuorum_), we perform genome-wide comparisons of urban and rural bumblebees, which show striking phenotypic differences.
   repo: 
-  tags:
+  tags: [Ongoing]
 - title: Alcon blue butterflies
   subtitle: 
   group: featured
@@ -45,7 +45,7 @@
   link:
   description: In collaboration with practitioners, we use genomic tools to investigate, how small-scale geographic and anthropogenic structures shape genetic patterns across populations of the endangered Alcon blue butterfly in Switzerland 
   repo: 
-  tags:
+  tags: [Completed]
 - title: GENSCOP
   subtitle: 
   group: featured
@@ -53,4 +53,4 @@
   link: https://www.wsl.ch/en/projects/genscop-a-national-platform-for-genetic-sudies-on-species-conservation/
   description: The pilot project GENSCOP (Genetics of Species Conservation Platform) aims at establishing a national platform, which allows the federal and cantonal authorities to tackle emerging questions of applied conservation by means of genetic methods. 
   repo: 
-  tags:
+  tags: [Ongoing]
